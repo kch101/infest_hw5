@@ -1,0 +1,14 @@
+.venv/
+target/
+tmp/
+.DS_Store
+.env
+local-access/
+__pycache__/
+*.log
+/*.pdf
+*.key
+*.p12
+*.pfx
+*.pem
+*.password

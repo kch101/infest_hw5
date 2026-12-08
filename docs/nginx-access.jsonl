@@ -1,0 +1,8 @@
+{"time": "2026-12-07T19:36:54+00:00", "method": "GET", "uri": "/dashboard", "status": 302, "client_dn": "CN=student,O=MacroLab Learners", "client_verify": "SUCCESS"}
+{"time": "2026-12-07T19:36:54+00:00", "method": "GET", "uri": "/api/me", "status": 401, "client_dn": "CN=student,O=MacroLab Learners", "client_verify": "SUCCESS"}
+{"time": "2026-12-07T19:36:54+00:00", "method": "OPTIONS", "uri": "/api/me", "status": 403, "client_dn": "CN=student,O=MacroLab Learners", "client_verify": "SUCCESS"}
+{"time": "2026-12-07T19:36:54+00:00", "method": "OPTIONS", "uri": "/api/me", "status": 200, "client_dn": "CN=student,O=MacroLab Learners", "client_verify": "SUCCESS"}
+{"time": "2026-12-07T19:36:54+00:00", "method": "POST", "uri": "/learn/gdp/answer", "status": 403, "client_dn": "CN=student,O=MacroLab Learners", "client_verify": "SUCCESS"}
+{"time": "2026-12-07T19:36:54+00:00", "method": "POST", "uri": "/logout", "status": 403, "client_dn": "CN=student,O=MacroLab Learners", "client_verify": "SUCCESS"}
+{"time": "2026-12-07T19:36:54+00:00", "method": "GET", "uri": "/", "status": 200, "client_dn": "CN=student,O=MacroLab Learners", "client_verify": "SUCCESS"}
+{"time": "2026-12-07T19:37:00+00:00", "method": "GET", "uri": "/dashboard", "status": 200, "client_dn": "CN=student,O=MacroLab Learners", "client_verify": "SUCCESS"}
