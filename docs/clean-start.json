@@ -1,0 +1,8 @@
+{
+  "clean_project": "macrolab-check-20261207",
+  "fresh_volumes": true,
+  "no_certificate_status": 403,
+  "landing_status": 200,
+  "keycloak_discovery_status": 200,
+  "passed": true
+}

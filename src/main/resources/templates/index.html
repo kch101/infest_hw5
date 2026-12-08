@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head('Экономика города в твоих руках')}"></head>
+<body><a class="skip" href="#content">К содержанию</a><header th:replace="~{layout :: header}"></header>
+<main id="content">
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="live-dot"></span> FIELD NOTES / VICE CITY / 001</div>
+      <h1>ГОРОД ЖИВЁТ.<br>ТЫ <span class="amber">ПОНИМАЕШЬ</span><br>ЕГО ЭКОНОМИКУ.</h1>
+      <p class="lead">Почему дорожает бензин, растёт выпуск и лопаются пузыри. Изучай макроэкономику на примерах вымышленного города из GTA VI.</p>
+      <div class="actions"><a class="button" href="/login">Начать обучение <span>↗</span></a><a class="text-link" href="#program">Посмотреть программу ↓</a></div>
+      <div class="hero-meta"><span><b>03</b> учебных модуля</span><span><b>24</b> минуты на основы</span><span><b>∞</b> попыток разобраться</span></div>
+    </div>
+    <div class="city-panel" role="img" aria-label="Янтарная схема города и график его экономического выпуска">
+      <div class="city-top"><span>VICE CITY / ECONOMIC OBSERVATORY</span><span class="teal">● LIVE MODEL</span></div>
+      <div class="city-grid"></div><div class="sun"></div>
+      <div class="skyline"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="city-label">VICE<br><span>ECONOMICS</span><small>THE CITY IS YOUR CASE STUDY</small></div>
+      <div class="chart-overlay"><span>ВЫПУСК ГОРОДА</span><strong>Y = C + I + G + NX</strong><svg viewBox="0 0 360 70" aria-hidden="true"><path d="M0 65 L35 55 L65 60 L100 30 L130 40 L170 20 L205 45 L240 25 L275 30 L310 8 L360 1"/></svg><span class="teal">МЕНЯЙ ПАРАМЕТРЫ. ПРОВЕРЯЙ ГИПОТЕЗЫ.</span></div>
+      <div class="coordinate">25°46′ N &nbsp; 80°11′ W <span>SIMULATION / 2026</span></div>
+    </div>
+  </section>
+  <div class="ticker"><span>ВВП И ВЫПУСК <b>↗</b></span><span>ИНФЛЯЦИЯ <b>↗</b></span><span>ПРОЦЕНТНЫЕ СТАВКИ <b>↗</b></span><span>КРЕДИТНЫЕ ЦИКЛЫ <b>↗</b></span><span>ЭКОНОМИЧЕСКИЕ КРИЗИСЫ <b>↗</b></span></div>
+  <section id="program" class="section">
+    <div class="section-heading"><div><div class="eyebrow">ТВОЙ МАРШРУТ / 01—03</div><h2>ОТ ПЕРВОГО ДОЛЛАРА<br>ДО БОЛЬШОГО КРИЗИСА</h2></div><p>Короткий материал, расчётная модель<br>и задача, чтобы проверить себя.</p></div>
+    <div class="cards"><a th:each="lesson : ${lessons}" th:href="@{/learn/{slug}(slug=${lesson.slug})}" class="lesson-card"><div class="card-meta"><span th:text="${lesson.category}"></span><span th:text="'/' + ${lesson.number}"></span></div><div class="card-symbol" th:text="${lesson.number == '01' ? 'Y↑' : lesson.number == '02' ? '%↗' : '↘↗'}"></div><h3 th:text="${lesson.title}"></h3><p th:text="${lesson.description}"></p><div class="card-bottom"><span th:text="${lesson.duration}"></span><span class="amber">Открыть модуль ↗</span></div></a></div>
+  </section>
+  <section class="approach"><div class="eyebrow">МЕТОД / LEARN BY DOING</div><h2>ПОДВИНЬ ПОЛЗУНОК.<br><span class="amber">ПОСЧИТАЙ ПОСЛЕДСТВИЯ.</span></h2><p>Подними расходы города. Сравни номинальный и реальный доход. Каждую формулу можно проверить на числах, а результат задачи сохранится в твоём кабинете.</p><a class="button ghost" href="/login">Открыть лабораторию ↗</a><div class="approach-formula" aria-hidden="true">ΔY<span>=</span><b>1 / (1 − MPC)</b><span>× ΔG</span></div></section>
+  <div th:replace="~{layout :: notice}"></div>
+</main><footer th:replace="~{layout :: footer}"></footer></body></html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head th:fragment="head(title)">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark"><meta name="theme-color" content="#140802">
+  <title th:text="${title} + ' · MacroLab'">MacroLab</title>
+  <link rel="stylesheet" th:href="@{/styles.css}"><script th:src="@{/app.js}" defer></script>
+</head>
+<body>
+<header class="top" th:fragment="header">
+  <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">M<span>↗</span></span><span>MACRO<span class="amber">LAB</span><small>ЭКОНОМИЧЕСКАЯ ЛАБОРАТОРИЯ</small></span></a>
+  <nav aria-label="Главная навигация">
+    <a href="/#program" sec:authorize="isAnonymous()">Программа</a>
+    <a href="/dashboard" sec:authorize="isAuthenticated()">Моё обучение</a>
+    <a href="/learn/crises" sec:authorize="isAuthenticated()">Кризисы</a>
+    <a href="/admin" sec:authorize="hasRole('admin')">Администратор ↗</a>
+  </nav>
+  <a class="button small ghost" href="/login" sec:authorize="isAnonymous()">Войти <span>↗</span></a>
+  <form th:action="@{/logout}" method="post" sec:authorize="isAuthenticated()"><button class="button small ghost" type="submit">Выйти ↗</button></form>
+</header>
+<footer th:fragment="footer"><a class="footer-brand" href="/">MACROLAB <span>© 2026</span></a><span>Учебный проект · Макроэкономика через игровые ситуации</span><span class="status"><i></i> Лаборатория открыта</span></footer>
+<div th:fragment="notice" class="notice"><span class="tag">УЧЕБНАЯ МОДЕЛЬ</span> Ситуации и числа вымышлены. Упоминание GTA VI служит контекстом для задач; материалы не описывают механики игры. Проект не связан с Rockstar Games.</div>
+</body></html>

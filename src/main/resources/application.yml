@@ -1,0 +1,28 @@
+spring:
+  config:
+    import: optional:configtree:/run/app-config/
+  datasource:
+    url: jdbc:postgresql://postgres:5432/macrolab
+    username: macrolab
+  sql:
+    init:
+      mode: always
+  thymeleaf:
+    cache: true
+server:
+  forward-headers-strategy: framework
+  servlet:
+    session:
+      timeout: 20m
+      cookie:
+        name: __Host-MACROLAB
+        secure: true
+        http-only: true
+        same-site: lax
+        path: /
+  error:
+    include-message: never
+    include-stacktrace: never
+    whitelabel.enabled: false
+app:
+  origin: https://localhost:8443

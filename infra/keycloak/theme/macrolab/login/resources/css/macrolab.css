@@ -1,0 +1,10 @@
+:root{--pf-v5-global--primary-color--100:#ffb347;--pf-v5-global--primary-color--200:#ffd18e;--pf-v5-global--BackgroundColor--100:#1c0d04;--pf-v5-global--Color--100:#fff1d6}
+body,.login-pf body{background:#140802!important;color:#fff1d6;font-family:ui-monospace,Menlo,monospace}
+.pf-v5-c-login__main,.card-pf{background:#1c0d04!important;border:1px solid #684524!important;border-radius:0!important;box-shadow:0 0 70px #ffb34715!important}
+.pf-v5-c-login__header,#kc-header{color:#ffb347!important}
+input{color:#fff1d6!important;background:#241207!important;border-color:#956435!important}
+button[type=submit],input[type=submit],.pf-v5-c-button.pf-m-primary{background:#ffb347!important;color:#140802!important;border-radius:0!important}
+a{color:#ffb347!important}
+.pf-v5-c-login__main-header{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:14px!important}
+#kc-page-title{word-break:normal!important;overflow-wrap:normal!important;flex-shrink:0!important;width:100%!important;font-size:26px!important}
+#kc-locale{align-self:flex-end!important;margin-bottom:8px}

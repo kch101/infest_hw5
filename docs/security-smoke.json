@@ -1,0 +1,57 @@
+{
+  "base": "https://localhost:8443",
+  "checked_at": "2026-12-07T19:36:54.226635+00:00",
+  "tls_verification": true,
+  "checks": [
+    {
+      "check": "No client certificate rejected",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "Untrusted client certificate rejected",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "Trusted CA + valid client certificate",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "check": "Guest cannot open learning cabinet",
+      "status": 302,
+      "passed": true
+    },
+    {
+      "check": "Guest API access rejected",
+      "status": 401,
+      "passed": true
+    },
+    {
+      "check": "Foreign CORS origin rejected",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "Same-origin preflight succeeds",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "check": "Missing CSRF rejected",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "Logout requires CSRF",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "Forged proxy host cannot change trusted origin",
+      "status": 200,
+      "passed": true
+    }
+  ]
+}
